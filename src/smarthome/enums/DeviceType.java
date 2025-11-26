@@ -3,5 +3,8 @@ package smarthome.enums;
 public enum DeviceType {
     LIGHT,
     THERMOSTAT,
-    LOCK
+    LOCK,
+    TV,
+    WATER_DISPENSER,
+    MASSAGE_CHAIR
 }

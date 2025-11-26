@@ -54,6 +54,37 @@ public class Scene {
                         else ((smarthome.devices.SmartLock) device).unlock();
                     }
                     break;
+                case "channel":
+                    if (device instanceof smarthome.devices.SmartTV && value instanceof Integer) {
+                        ((smarthome.devices.SmartTV) device).setChannel((Integer) value);
+                    }
+                    break;
+                case "volume":
+                    if (device instanceof smarthome.devices.SmartTV && value instanceof Integer) {
+                        ((smarthome.devices.SmartTV) device).setVolume((Integer) value);
+                    }
+                    break;
+                case "mode":
+                    if (device instanceof smarthome.devices.SmartWaterDispenser && value instanceof String) {
+                        ((smarthome.devices.SmartWaterDispenser) device).setMode((String) value);
+                    }
+                    break;
+                case "massageIntensity":
+                    if (device instanceof smarthome.devices.SmartMassageChair && value instanceof Integer) {
+                        ((smarthome.devices.SmartMassageChair) device).setMassageIntensity((Integer) value);
+                    }
+                    break;
+                case "backrestAngle":
+                    if (device instanceof smarthome.devices.SmartMassageChair && value instanceof Integer) {
+                        ((smarthome.devices.SmartMassageChair) device).setBackrestAngle((Integer) value);
+                    }
+                    break;
+                case "massaging":
+                    if (device instanceof smarthome.devices.SmartMassageChair && value instanceof Boolean) {
+                        if ((Boolean) value) ((smarthome.devices.SmartMassageChair) device).startMassage();
+                        else ((smarthome.devices.SmartMassageChair) device).stopMassage();
+                    }
+                    break;
             }
         }
     }
