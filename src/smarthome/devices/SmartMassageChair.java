@@ -75,7 +75,7 @@ public class SmartMassageChair extends Device implements Controllable {
 
     @Override
     public String getStatus() {
-        return String.format("Massage Chair: %s, Intensity: %d, Angle: %d°, Massaging: %s, On: %s",
-                name, massageIntensity, backrestAngle, isMassaging, isOn);
+        return String.format("Massage Chair: %s, Intensity: %d, Angle: %d°, Massaging: %s, On: %s, Online: %s",
+                name, massageIntensity, backrestAngle, isMassaging, isOn ,isOnline);
     }
 }

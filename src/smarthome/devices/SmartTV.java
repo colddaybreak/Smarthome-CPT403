@@ -72,7 +72,7 @@ public class SmartTV extends Device implements Controllable {
 
     @Override
     public String getStatus() {
-        return String.format("TV: %s, Channel: %d, Volume: %d, Muted: %s, On: %s",
-                name, channel, volume, isMuted, isOn);
+        return String.format("TV: %s, Channel: %d, Volume: %d, Muted: %s, On: %s, Online: %s",
+                name, channel, volume, isMuted, isOn, isOnline);
     }
 }

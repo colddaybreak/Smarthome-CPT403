@@ -38,8 +38,8 @@ public class SmartThermostat extends Device implements TemperatureControllable {
 
     @Override
     public String getStatus() {
-        return String.format("Thermostat: %s, Target: %.1f°C, Current: %.1f°C, On: %s",
-                name, targetTemperature, currentTemperature, isOn);
+        return String.format("Thermostat: %s, Target: %.1f°C, Current: %.1f°C, On: %s, Online: %s",
+                name, targetTemperature, currentTemperature, isOn ,isOnline);
     }
 
     public double getCurrentTemperature() {

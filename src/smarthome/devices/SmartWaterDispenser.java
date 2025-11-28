@@ -69,7 +69,7 @@ public class SmartWaterDispenser extends Device implements Controllable {
 
     @Override
     public String getStatus() {
-        return String.format("Water Dispenser: %s, Temperature: %d°C, Mode: %s, On: %s",
-                name, temperature, mode, isOn);
+        return String.format("Water Dispenser: %s, Temperature: %d°C, Mode: %s, On: %s, Online: %s",
+                name, temperature, mode, isOn, isOnline);
     }
 }
